@@ -103,5 +103,8 @@
 
 **Outcome:** Evaluated the contribution of AAPL market features to a feedforward neural network and compared full-feature and reduced-feature models using validation performance.
 
+### Week 8
+- Day 5: Neural network regularization, dropout, weight decay, early stopping, training vs validation loss, generalization, validation-period stability, final test evaluation
+
 
 
