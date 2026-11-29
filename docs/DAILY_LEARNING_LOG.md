@@ -109,5 +109,6 @@
 ### Week 8
 - Day 6: Neural network evaluation, log loss, Brier score, balanced accuracy, precision and recall, ROC-AUC, threshold sensitivity, probability calibration, chronological robustness analysis, baseline comparison
 
+- Day 7: Neural network capstone, end-to-end AAPL prediction pipeline, architecture comparison, regularization, early stopping, validation-based model selection, test evaluation, permutation feature importance, model serialization and reload verification
 
 
