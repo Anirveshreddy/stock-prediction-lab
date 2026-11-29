@@ -106,5 +106,8 @@
 ### Week 8
 - Day 5: Neural network regularization, dropout, weight decay, early stopping, training vs validation loss, generalization, validation-period stability, final test evaluation
 
+### Week 8
+- Day 6: Neural network evaluation, log loss, Brier score, balanced accuracy, precision and recall, ROC-AUC, threshold sensitivity, probability calibration, chronological robustness analysis, baseline comparison
+
 
 
