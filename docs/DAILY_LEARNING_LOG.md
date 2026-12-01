@@ -111,4 +111,7 @@
 
 - Day 7: Neural network capstone, end-to-end AAPL prediction pipeline, architecture comparison, regularization, early stopping, validation-based model selection, test evaluation, permutation feature importance, model serialization and reload verification
 
+### Week 9
+- Day 1: Sequence modeling fundamentals, sliding windows, lookback periods, LSTM input shapes, chronological sequence preparation, leakage-safe scaling
+
 
