@@ -116,3 +116,4 @@
 
 - Day 2: Vanilla RNN architecture, hidden states, recurrent sequence processing, PyTorch nn.RNN, BCEWithLogitsLoss, early stopping, validation-based checkpoint selection
 
+- Day 3: LSTM architecture, vanishing gradients, forget/input/output gates, cell states vs hidden states, PyTorch nn.LSTM, recurrent model training and evaluation
