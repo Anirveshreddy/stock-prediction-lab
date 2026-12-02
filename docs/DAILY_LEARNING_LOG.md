@@ -114,4 +114,5 @@
 ### Week 9
 - Day 1: Sequence modeling fundamentals, sliding windows, lookback periods, LSTM input shapes, chronological sequence preparation, leakage-safe scaling
 
+- Day 2: Vanilla RNN architecture, hidden states, recurrent sequence processing, PyTorch nn.RNN, BCEWithLogitsLoss, early stopping, validation-based checkpoint selection
 
