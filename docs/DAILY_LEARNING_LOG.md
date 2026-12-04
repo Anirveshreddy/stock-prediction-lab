@@ -119,3 +119,5 @@
 - Day 3: LSTM architecture, vanishing gradients, forget/input/output gates, cell states vs hidden states, PyTorch nn.LSTM, recurrent model training and evaluation
 
 - Day 4: GRU architecture, reset and update gates, hidden-state updates, PyTorch nn.GRU, recurrent model training, early stopping and baseline comparison
+
+- Day 5: RNN vs LSTM vs GRU comparison, controlled experiments, recurrent architecture complexity, validation-based checkpoint selection, test evaluation, baseline comparison
