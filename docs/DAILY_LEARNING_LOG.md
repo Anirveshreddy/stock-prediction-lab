@@ -123,3 +123,5 @@
 - Day 5: RNN vs LSTM vs GRU comparison, controlled experiments, recurrent architecture complexity, validation-based checkpoint selection, test evaluation, baseline comparison
 
 - Day 6: GRU sequence-length experiments, hidden-size tuning, controlled model comparisons, validation-based configuration selection, test-set evaluation, model complexity and overfitting
+
+- Day 7: Sequence modeling capstone, RNN LSTM GRU comparison, GRU sequence-length and hidden-size experiments, validation-based model selection, test evaluation, baseline comparison, checkpoint saving and reload verification
