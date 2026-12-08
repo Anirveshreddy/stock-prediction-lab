@@ -125,3 +125,7 @@
 - Day 6: GRU sequence-length experiments, hidden-size tuning, controlled model comparisons, validation-based configuration selection, test-set evaluation, model complexity and overfitting
 
 - Day 7: Sequence modeling capstone, RNN LSTM GRU comparison, GRU sequence-length and hidden-size experiments, validation-based model selection, test evaluation, baseline comparison, checkpoint saving and reload verification
+
+
+### Week 10
+- Day 1: Transformer foundations, attention mechanisms, Query Key Value projections, scaled dot-product self-attention, softmax attention weights, causal masking, PyTorch implementation
