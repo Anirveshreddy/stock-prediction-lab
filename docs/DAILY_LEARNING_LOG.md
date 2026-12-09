@@ -129,3 +129,5 @@
 
 ### Week 10
 - Day 1: Transformer foundations, attention mechanisms, Query Key Value projections, scaled dot-product self-attention, softmax attention weights, causal masking, PyTorch implementation
+
+- Day 2: Sinusoidal positional encoding, sequence-order representation, embedding projections, multi-head self-attention, Q/K/V head splitting, attention visualization, PyTorch MultiheadAttention
