@@ -131,3 +131,7 @@
 - Day 1: Transformer foundations, attention mechanisms, Query Key Value projections, scaled dot-product self-attention, softmax attention weights, causal masking, PyTorch implementation
 
 - Day 2: Sinusoidal positional encoding, sequence-order representation, embedding projections, multi-head self-attention, Q/K/V head splitting, attention visualization, PyTorch MultiheadAttention
+
+- Day 3: Transformer encoder architecture, residual connections, layer normalization, position-wise feed-forward networks, encoder stacking, PyTorch Transformer implementation, sequence-to-one classification head
+
+- Day 4: Transformer stock prediction pipeline, chronological data splitting, training-only feature scaling, sliding-window sequences, PyTorch Transformer training, AdamW optimization, validation-based early stopping, test evaluation, baseline comparison, checkpoint saving and reloading
