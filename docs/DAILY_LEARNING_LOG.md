@@ -139,3 +139,5 @@
 - Day 5: Transformer hyperparameter tuning, model dimension and attention head experiments, encoder depth comparison, dropout regularization, learning-rate optimization, validation-based model selection, experiment tracking and checkpoint management
 
 - Day 6: Transformer evaluation, baseline comparison, probability calibration, chronological performance diagnostics, confidence and error analysis, random-seed robustness, attention interpretation limitations, evaluation reporting
+
+- Day 7: Standalone Transformer capstone, adjusted open-to-open target engineering, chronological data splitting, training-only standardization, Transformer training across random seeds, validation-based model selection, baseline comparison, calibration, chronological error analysis, checkpoint verification, research-readiness reporting
