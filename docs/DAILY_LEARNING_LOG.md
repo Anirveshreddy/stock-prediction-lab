@@ -137,3 +137,5 @@
 - Day 4: Transformer stock prediction pipeline, chronological data splitting, training-only feature scaling, sliding-window sequences, PyTorch Transformer training, AdamW optimization, validation-based early stopping, test evaluation, baseline comparison, checkpoint saving and reloading
 
 - Day 5: Transformer hyperparameter tuning, model dimension and attention head experiments, encoder depth comparison, dropout regularization, learning-rate optimization, validation-based model selection, experiment tracking and checkpoint management
+
+- Day 6: Transformer evaluation, baseline comparison, probability calibration, chronological performance diagnostics, confidence and error analysis, random-seed robustness, attention interpretation limitations, evaluation reporting
