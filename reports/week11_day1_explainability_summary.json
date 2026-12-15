@@ -1,0 +1,39 @@
+{
+    "week": 11,
+    "day": 1,
+    "topic": "Model explainability foundations",
+    "model": "RandomForestClassifier",
+    "random_seed": 42,
+    "feature_count": 10,
+    "training_rows": 1922,
+    "validation_rows": 410,
+    "test_rows_reserved": 410,
+    "validation_metrics": {
+        "log_loss": 0.6914594684245031,
+        "accuracy": 0.5439024390243903,
+        "balanced_accuracy": 0.5434834348819497,
+        "roc_auc": 0.54503046458492
+    },
+    "top_individual_features": [
+        "sma_20_ratio",
+        "volume_change",
+        "return_1d",
+        "intraday_range",
+        "volume_ratio"
+    ],
+    "top_feature_groups": [
+        "Moving averages",
+        "Price and volume activity",
+        "Returns",
+        "Volatility"
+    ],
+    "permutation_repeats": 20,
+    "test_set_used": false,
+    "limitations": [
+        "Permutation importance measures model dependence, not causation.",
+        "Correlated features can distribute or mask importance.",
+        "Importance is specific to this model and validation period.",
+        "Only one stock was evaluated.",
+        "No test-set performance claim is made."
+    ]
+}
