@@ -1,0 +1,55 @@
+{
+    "project": "AAPL Sequence Modeling",
+    "week": 9,
+    "architectures_compared": [
+        "RNN",
+        "LSTM",
+        "GRU"
+    ],
+    "features": [
+        "return_1d",
+        "return_2d",
+        "return_5d",
+        "volatility_5d",
+        "volatility_20d",
+        "sma_5_ratio",
+        "sma_20_ratio",
+        "intraday_range",
+        "volume_change",
+        "volume_ratio"
+    ],
+    "lookback_experiments": [
+        10,
+        20,
+        40
+    ],
+    "hidden_size_experiments": [
+        16,
+        32,
+        64
+    ],
+    "selected_gru": "hidden_16",
+    "selected_lookback": 20,
+    "selected_hidden_size": 16,
+    "best_validation_loss": 0.6949038207530975,
+    "test_metrics": {
+        "test_log_loss": 0.6922671794891357,
+        "accuracy": 0.5486486486486486,
+        "balanced_accuracy": 0.5486620885626332,
+        "roc_auc": 0.5389829505091168
+    },
+    "baseline_metrics": {
+        "prevalence_log_loss": 0.6868501305070361,
+        "majority_accuracy": 0.5567567567567567,
+        "majority_balanced_accuracy": 0.5
+    },
+    "checkpoint": "models\\week9_sequence_capstone_best_gru.pth",
+    "prediction_reload_max_difference": 0.0,
+    "limitations": [
+        "Single stock",
+        "Single chronological split",
+        "Binary direction target",
+        "No demonstrated profitability from predictive metrics alone",
+        "No live or paper trading validation"
+    ]
+}

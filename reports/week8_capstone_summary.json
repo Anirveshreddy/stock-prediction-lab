@@ -1,0 +1,45 @@
+{
+    "project": "AAPL Neural Network Capstone",
+    "selected_model": "Small",
+    "selected_configuration": {
+        "hidden_sizes": [
+            16,
+            8
+        ],
+        "dropout_rate": 0.0,
+        "weight_decay": 0.0
+    },
+    "number_of_features": 10,
+    "training_samples": 1922,
+    "validation_samples": 410,
+    "test_samples": 410,
+    "training_start": "2015-02-02",
+    "training_end": "2022-09-19",
+    "validation_start": "2022-09-22",
+    "validation_end": "2024-05-09",
+    "test_start": "2024-05-14",
+    "test_end": "2025-12-31",
+    "test_metrics": {
+        "log_loss": 0.6915578246116638,
+        "brier_score": 0.24919702112674713,
+        "accuracy": 0.5048780487804878,
+        "balanced_accuracy": 0.522878425113062,
+        "roc_auc": 0.5612711311035333
+    },
+    "validation_log_loss": 0.6930767120384589,
+    "baseline_test_log_loss": 0.6855717301368713,
+    "permutation_importance_top_features": [
+        "sma_20_ratio",
+        "return_1d",
+        "volatility_20d",
+        "return_2d",
+        "volume_ratio"
+    ],
+    "limitations": [
+        "One asset: AAPL",
+        "One chronological train-validation-test split",
+        "Historical performance does not guarantee future performance",
+        "No transaction costs or slippage included",
+        "Prediction quality does not establish trading profitability"
+    ]
+}

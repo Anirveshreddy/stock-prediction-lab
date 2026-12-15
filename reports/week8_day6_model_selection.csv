@@ -1,0 +1,4 @@
+model,best_epoch,validation_log_loss
+Plain,1,0.6946099996566772
+Dropout,1,0.6941295266151428
+Combined,1,0.6939119100570679

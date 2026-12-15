@@ -1,0 +1,4 @@
+model,hidden_sizes,dropout,weight_decay,best_epoch,best_validation_log_loss
+Small,"[16, 8]",0.0,0.0,2,0.6930767120384589
+Medium,"[32, 16]",0.2,0.001,1,0.6944124306120524
+Wide,"[64, 32, 16]",0.2,0.01,6,0.6966790597613265

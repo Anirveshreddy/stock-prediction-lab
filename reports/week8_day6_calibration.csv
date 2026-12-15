@@ -1,0 +1,4 @@
+probability_bin,samples,mean_predicted_probability,actual_positive_rate
+"(0.4, 0.5]",62,0.49647075,0.5322581
+"(0.5, 0.6]",347,0.515581,0.57060516
+"(0.6, 0.7]",1,0.61356044,0.0

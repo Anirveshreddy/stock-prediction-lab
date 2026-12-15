@@ -1,0 +1,2 @@
+selected_gru,lookback,hidden_size,test_log_loss,accuracy,balanced_accuracy,roc_auc,prevalence_log_loss,majority_accuracy,majority_balanced_accuracy
+hidden_16,20,16,0.6922671794891357,0.5486486486486486,0.5486620885626332,0.5389829505091168,0.6868501305070361,0.5567567567567567,0.5

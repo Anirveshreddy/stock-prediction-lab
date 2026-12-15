@@ -1,0 +1,2 @@
+selected_experiment,lookback,hidden_size,test_log_loss,test_accuracy,test_balanced_accuracy,test_roc_auc,prevalence_baseline_log_loss,majority_baseline_accuracy,majority_baseline_balanced_accuracy
+hidden_16,20,16,0.6922705769538879,0.5487179487179488,0.5418449197860963,0.5302139037433155,0.685584336193817,0.5641025641025641,0.5

@@ -1,0 +1,4 @@
+model,log_loss,balanced_accuracy,roc_auc
+Neural Network,0.6885826587677002,0.5095770151636073,0.542842632228107
+Training Prevalence,0.6855717301368713,0.5,0.5
+Majority Class,0.6931471805599453,0.5,0.5
