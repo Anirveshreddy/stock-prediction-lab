@@ -144,3 +144,5 @@
 
 ### Week 11
 - Day 1: Model explainability foundations, global and local explanations, Random Forest baseline, validation-based permutation importance, correlated feature analysis, grouped permutation importance, local prediction diagnostics
+
+- Day 2: SHAP explainability, TreeExplainer, baseline predictions, SHAP values, global and local explanations, waterfall plots, SHAP feature importance, comparison with permutation importance, explainability limitations

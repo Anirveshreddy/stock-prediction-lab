@@ -1,0 +1,28 @@
+{
+    "project": "Stock Prediction Lab",
+    "week": 11,
+    "day": 2,
+    "topic": "SHAP Explainability",
+    "model": "RandomForestClassifier",
+    "explainer": "TreeExplainer",
+    "explained_output": "Positive-class probability",
+    "background_size": 100,
+    "explained_observations": 200,
+    "validation_log_loss": 0.6937454001794691,
+    "validation_roc_auc": 0.5241664881844792,
+    "maximum_additivity_difference": 2.90501611655003e-09,
+    "top_5_features": [
+        "sma_20_ratio",
+        "sma_5_ratio",
+        "volatility_5d",
+        "return_1d",
+        "return_2d"
+    ],
+    "limitations": [
+        "SHAP explanations describe model behavior, not causation.",
+        "Correlated features can share or redistribute contributions.",
+        "Explanations use a sample of validation observations.",
+        "Results are specific to this model, dataset, and reference population.",
+        "Historical AAPL results do not establish future trading performance."
+    ]
+}
