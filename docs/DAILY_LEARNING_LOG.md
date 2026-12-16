@@ -146,3 +146,5 @@
 - Day 1: Model explainability foundations, global and local explanations, Random Forest baseline, validation-based permutation importance, correlated feature analysis, grouped permutation importance, local prediction diagnostics
 
 - Day 2: SHAP explainability, TreeExplainer, baseline predictions, SHAP values, global and local explanations, waterfall plots, SHAP feature importance, comparison with permutation importance, explainability limitations
+
+- Day 3: Cross-model explainability, Logistic Regression, Random Forest, Gradient Boosting, common probability-scale SHAP explanations, global and local feature contributions, feature-ranking comparison, Spearman rank agreement
