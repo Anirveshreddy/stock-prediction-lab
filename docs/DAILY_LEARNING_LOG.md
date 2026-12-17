@@ -148,3 +148,5 @@
 - Day 2: SHAP explainability, TreeExplainer, baseline predictions, SHAP values, global and local explanations, waterfall plots, SHAP feature importance, comparison with permutation importance, explainability limitations
 
 - Day 3: Cross-model explainability, Logistic Regression, Random Forest, Gradient Boosting, common probability-scale SHAP explanations, global and local feature contributions, feature-ranking comparison, Spearman rank agreement
+
+- Day 4: Temporal feature importance stability, expanding-window retraining, chronological evaluation windows, permutation importance across periods, feature ranking stability, Spearman correlation, permutation variability and robustness analysis

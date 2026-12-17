@@ -1,0 +1,11 @@
+feature,Window 1,Window 2,Window 3
+intraday_range,7.0,9.0,6.0
+return_1d,1.0,10.0,3.0
+return_2d,4.0,3.0,7.0
+return_5d,10.0,2.0,4.0
+sma_20_ratio,3.0,1.0,1.0
+sma_5_ratio,2.0,6.0,2.0
+volatility_20d,8.0,8.0,9.0
+volatility_5d,5.0,7.0,10.0
+volume_change,6.0,4.0,5.0
+volume_ratio,9.0,5.0,8.0

@@ -1,0 +1,100 @@
+{
+    "project": "Stock Prediction Lab",
+    "week": 11,
+    "day": 4,
+    "topic": "Feature importance stability and robustness",
+    "model": "RandomForestClassifier",
+    "importance_method": "Permutation importance",
+    "scoring": "neg_log_loss",
+    "permutation_repeats": 20,
+    "evaluation_windows": [
+        {
+            "window": "Window 1",
+            "train_start": 0,
+            "train_end_exclusive": 1372,
+            "eval_start": 1374,
+            "eval_end_exclusive": 1646
+        },
+        {
+            "window": "Window 2",
+            "train_start": 0,
+            "train_end_exclusive": 1646,
+            "eval_start": 1648,
+            "eval_end_exclusive": 1920
+        },
+        {
+            "window": "Window 3",
+            "train_start": 0,
+            "train_end_exclusive": 1920,
+            "eval_start": 1922,
+            "eval_end_exclusive": 2195
+        }
+    ],
+    "validation_metrics": [
+        {
+            "window": "Window 1",
+            "train_observations": 1372,
+            "evaluation_observations": 272,
+            "log_loss": 0.6823600780297279,
+            "accuracy": 0.5661764705882353,
+            "balanced_accuracy": 0.5542720139494333,
+            "roc_auc": 0.5705645161290323
+        },
+        {
+            "window": "Window 2",
+            "train_observations": 1646,
+            "evaluation_observations": 272,
+            "log_loss": 0.6910197332932768,
+            "accuracy": 0.5477941176470589,
+            "balanced_accuracy": 0.545774647887324,
+            "roc_auc": 0.5535211267605633
+        },
+        {
+            "window": "Window 3",
+            "train_observations": 1920,
+            "evaluation_observations": 273,
+            "log_loss": 0.686598117176802,
+            "accuracy": 0.5238095238095238,
+            "balanced_accuracy": 0.5223776223776224,
+            "roc_auc": 0.5548144163528779
+        }
+    ],
+    "rank_correlations": [
+        {
+            "window_a": "Window 1",
+            "window_b": "Window 2",
+            "spearman_correlation": -0.17575757575757575,
+            "p_value": 0.6271883447764846
+        },
+        {
+            "window_a": "Window 1",
+            "window_b": "Window 3",
+            "spearman_correlation": 0.5030303030303029,
+            "p_value": 0.13833369839449194
+        },
+        {
+            "window_a": "Window 2",
+            "window_b": "Window 3",
+            "spearman_correlation": 0.309090909090909,
+            "p_value": 0.38484123026128353
+        }
+    ],
+    "most_consistently_important_features": [
+        "sma_20_ratio",
+        "sma_5_ratio",
+        "return_1d",
+        "return_2d",
+        "return_5d"
+    ],
+    "least_stable_feature": "return_1d",
+    "limitations": [
+        "Only one ticker, AAPL, is evaluated.",
+        "Three chronological windows provide limited evidence of stability.",
+        "Permutation importance can be affected by correlated features.",
+        "Permutation repeats measure shuffle variability, not uncertainty across market histories.",
+        "The model is retrained with expanding historical data in each window.",
+        "The final historical portion is reserved and not evaluated.",
+        "The target uses unadjusted Open prices while historical returns use adjusted Close prices.",
+        "Historical feature importance does not establish future predictive value or causality."
+    ]
+}
