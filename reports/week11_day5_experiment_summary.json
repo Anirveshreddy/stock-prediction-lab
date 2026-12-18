@@ -1,0 +1,56 @@
+{
+    "project": "Stock Prediction Lab",
+    "week": 11,
+    "day": 5,
+    "experiment_count": 9,
+    "selection_metric": "validation_log_loss",
+    "selected_run_id": "EXP_20261218T165208_05",
+    "selected_model": "RandomForest",
+    "best_validation_log_loss": 0.6926232950156064,
+    "final_test_metrics": {
+        "log_loss": 0.6954423096463942,
+        "brier_score": 0.2511350631385992,
+        "accuracy": 0.5024390243902439,
+        "balanced_accuracy": 0.49841177469023545,
+        "roc_auc": 0.5013942435925414
+    },
+    "reproducibility_max_prediction_difference": 2.220446049250313e-16,
+    "model_reload_max_prediction_difference": 2.220446049250313e-16,
+    "dataset_hash": "94283c49d944aba2d1b3083755a555b52c567be9d940f07cebef49c3b1a0485b",
+    "environment": {
+        "python_version": "3.14.6",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "numpy_version": "2.5.3",
+        "pandas_version": "3.0.6",
+        "scikit_learn_version": "1.9.1",
+        "git_commit": "ce54ac7a7df573255c8eac02fbf3e758020f9c58",
+        "dataset_sha256": "94283c49d944aba2d1b3083755a555b52c567be9d940f07cebef49c3b1a0485b",
+        "feature_columns": [
+            "return_1d",
+            "return_2d",
+            "return_5d",
+            "volatility_5d",
+            "volatility_20d",
+            "sma_5_ratio",
+            "sma_20_ratio",
+            "intraday_range",
+            "volume_change",
+            "volume_ratio"
+        ],
+        "train_start": "2015-02-02 00:00:00",
+        "train_end": "2022-09-15 00:00:00",
+        "validation_start": "2022-09-20 00:00:00",
+        "validation_end": "2024-05-07 00:00:00",
+        "test_start": "2024-05-10 00:00:00",
+        "test_end": "2025-12-29 00:00:00"
+    },
+    "model_artifact": "models\\week11_day5_best_model.joblib",
+    "experiment_log": "reports\\week11_day5_experiment_tracking.csv",
+    "limitations": [
+        "Historical AAPL data only",
+        "Historical test period examined in earlier project experiments",
+        "Three random seeds provide limited stability evidence",
+        "No transaction costs or slippage included",
+        "Historical predictive performance does not establish trading profitability"
+    ]
+}

@@ -150,3 +150,5 @@
 - Day 3: Cross-model explainability, Logistic Regression, Random Forest, Gradient Boosting, common probability-scale SHAP explanations, global and local feature contributions, feature-ranking comparison, Spearman rank agreement
 
 - Day 4: Temporal feature importance stability, expanding-window retraining, chronological evaluation windows, permutation importance across periods, feature ranking stability, Spearman correlation, permutation variability and robustness analysis
+
+- Day 5: Experiment tracking and reproducibility, unique experiment run IDs, model configuration tracking, multi-seed experiments, validation-based model selection, environment and dataset fingerprinting, experiment CSV/JSON logging, model artifact saving and reload verification
