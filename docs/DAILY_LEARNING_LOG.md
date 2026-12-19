@@ -152,3 +152,5 @@
 - Day 4: Temporal feature importance stability, expanding-window retraining, chronological evaluation windows, permutation importance across periods, feature ranking stability, Spearman correlation, permutation variability and robustness analysis
 
 - Day 5: Experiment tracking and reproducibility, unique experiment run IDs, model configuration tracking, multi-seed experiments, validation-based model selection, environment and dataset fingerprinting, experiment CSV/JSON logging, model artifact saving and reload verification
+
+- Day 6: Model cards and responsible model reporting, intended and out-of-scope uses, dataset provenance, model metadata, evaluation metrics, chronological performance analysis, limitations and risk documentation, Markdown and JSON model cards, model artifact verification
