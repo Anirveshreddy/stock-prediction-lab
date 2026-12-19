@@ -1,0 +1,53 @@
+{
+  "project": "Stock Prediction Lab",
+  "capstone": "Week 11 Day 7",
+  "selected_model": "Random Forest",
+  "selected_run_id": "random_forest_seed_42",
+  "selected_seed": 42,
+  "validation_log_loss": 0.6926232950156062,
+  "test_metrics": {
+    "log_loss": 0.6954423096463942,
+    "brier_score": 0.2511350631385992,
+    "accuracy": 0.5024390243902439,
+    "balanced_accuracy": 0.49841177469023545,
+    "precision": 0.5668202764976958,
+    "recall": 0.5278969957081545,
+    "f1": 0.5466666666666666,
+    "roc_auc": 0.5013942435925414
+  },
+  "baseline_metrics": {
+    "log_loss": 0.6849072926105488,
+    "brier_score": 0.24588840722391597
+  },
+  "top_validation_features": [
+    "sma_20_ratio",
+    "return_5d",
+    "sma_5_ratio",
+    "volume_change",
+    "return_1d"
+  ],
+  "top_validation_feature_groups": [
+    "Volatility",
+    "Price and volume activity",
+    "Moving averages"
+  ],
+  "dataset_sha256": "94283c49d944aba2d1b3083755a555b52c567be9d940f07cebef49c3b1a0485b",
+  "model_path": "c:\\Users\\padam\\stock-prediction-lab\\models\\week11_day7_best_explainable_model.joblib",
+  "model_card_markdown": "c:\\Users\\padam\\stock-prediction-lab\\docs\\model_cards\\aapl_week11_day7_capstone_model_card.md",
+  "model_card_json": "c:\\Users\\padam\\stock-prediction-lab\\docs\\model_cards\\aapl_week11_day7_capstone_model_card.json",
+  "limitations_and_risks": [
+    "The model uses historical AAPL daily data only.",
+    "Historical relationships may not persist in future market conditions.",
+    "The dataset does not represent other stocks or asset classes.",
+    "The target is price direction, not the size of a price movement.",
+    "The model does not include transaction costs, slippage, taxes, or execution constraints.",
+    "The model has not been validated through live trading or paper trading.",
+    "The historical test period has been examined in earlier project experiments and is not a pristine untouched future period.",
+    "Permutation importance measures predictive reliance, not causation.",
+    "Correlated features can distort or distribute feature-importance estimates.",
+    "The experiment uses a limited set of model families and hyperparameters.",
+    "Reproducibility may vary across software and hardware environments."
+  ],
+  "reproducibility_passed": true,
+  "model_reload_verified": true
+}

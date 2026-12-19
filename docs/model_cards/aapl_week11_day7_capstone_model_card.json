@@ -1,0 +1,74 @@
+{
+  "model_name": "Random Forest",
+  "experiment_run_id": "random_forest_seed_42",
+  "model_seed": 42,
+  "project": "Stock Prediction Lab",
+  "asset": "AAPL",
+  "problem_type": "Binary classification",
+  "target": "Whether the next open-to-open return is positive: open[t+2] / open[t+1] - 1 > 0",
+  "features": [
+    "return_1d",
+    "return_2d",
+    "return_5d",
+    "volatility_5d",
+    "volatility_20d",
+    "sma_5_ratio",
+    "sma_20_ratio",
+    "intraday_range",
+    "volume_change",
+    "volume_ratio"
+  ],
+  "training_rows": 1920,
+  "validation_rows": 410,
+  "test_rows": 410,
+  "validation_log_loss": 0.6926232950156062,
+  "test_metrics": {
+    "log_loss": 0.6954423096463942,
+    "brier_score": 0.2511350631385992,
+    "accuracy": 0.5024390243902439,
+    "balanced_accuracy": 0.49841177469023545,
+    "precision": 0.5668202764976958,
+    "recall": 0.5278969957081545,
+    "f1": 0.5466666666666666,
+    "roc_auc": 0.5013942435925414
+  },
+  "baseline_metrics": {
+    "log_loss": 0.6849072926105488,
+    "brier_score": 0.24588840722391597
+  },
+  "dataset_sha256": "94283c49d944aba2d1b3083755a555b52c567be9d940f07cebef49c3b1a0485b",
+  "intended_uses": [
+    "Educational study of time-series classification.",
+    "Comparing model families and validation results.",
+    "Practicing model explainability and reproducible experiment tracking.",
+    "Demonstrating responsible model documentation."
+  ],
+  "out_of_scope_uses": [
+    "Autonomous trading or automated order execution.",
+    "Personalized investment recommendations.",
+    "Guaranteeing future stock-price direction or returns.",
+    "Using the model as the sole basis for investment decisions."
+  ],
+  "limitations_and_risks": [
+    "The model uses historical AAPL daily data only.",
+    "Historical relationships may not persist in future market conditions.",
+    "The dataset does not represent other stocks or asset classes.",
+    "The target is price direction, not the size of a price movement.",
+    "The model does not include transaction costs, slippage, taxes, or execution constraints.",
+    "The model has not been validated through live trading or paper trading.",
+    "The historical test period has been examined in earlier project experiments and is not a pristine untouched future period.",
+    "Permutation importance measures predictive reliance, not causation.",
+    "Correlated features can distort or distribute feature-importance estimates.",
+    "The experiment uses a limited set of model families and hyperparameters.",
+    "Reproducibility may vary across software and hardware environments."
+  ],
+  "explainability_method": "Individual and grouped permutation importance measured on validation data",
+  "temporal_robustness_method": "Three expanding-window Random Forest evaluations",
+  "reproducibility_check": {
+    "same_seed_same_model_passed": true,
+    "max_prediction_difference": 2.220446049250313e-16,
+    "model_reload_verified": true,
+    "max_reload_prediction_difference": 2.220446049250313e-16
+  },
+  "created_utc": "2026-12-19T19:47:17.750649+00:00"
+}
