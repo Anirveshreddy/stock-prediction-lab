@@ -1,0 +1,7 @@
+,missing_count,missing_percentage,data_type
+open,0,0.0,float64
+high,0,0.0,float64
+low,0,0.0,float64
+close,0,0.0,float64
+adj_close,0,0.0,float64
+volume,0,0.0,int64

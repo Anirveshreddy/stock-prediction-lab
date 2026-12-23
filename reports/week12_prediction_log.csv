@@ -1,0 +1,2 @@
+logged_at_utc,observation_date,model_name,prediction,positive_probability,negative_probability,threshold
+2026-12-23T23:06:15.518021+00:00,2025-12-31T00:00:00,Random Forest,1,0.5486913722075268,0.45130862779247366,0.5

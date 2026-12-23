@@ -1,0 +1,13 @@
+{
+    "generated_at_utc": "2026-12-23T23:06:31.495627+00:00",
+    "dataset_rows": 2766,
+    "valid_feature_rows": 2746,
+    "reference_rows": 2196,
+    "recent_rows": 550,
+    "latest_observation": "2025-12-31 00:00:00",
+    "features_review_flagged": 0,
+    "model_name": "Random Forest",
+    "prediction": 1,
+    "positive_probability": 0.5486913722075268,
+    "negative_probability": 0.45130862779247366
+}
