@@ -160,3 +160,5 @@
 ### Week 12 — Deployment and Portfolio Completion
 
 - Day 1: Deployment foundations, saved model loading, inference feature-pipeline recreation, model and feature compatibility checks, Streamlit dashboard development, historical data visualization, prediction probability display, local application testing
+
+- Day 2: Production-ready inference architecture, reusable feature-engineering module, model artifact validation, input data validation, prediction probability checks, automated unit testing with pytest, integration testing, Streamlit application refactoring and deployment debugging

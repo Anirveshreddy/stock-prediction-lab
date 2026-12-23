@@ -10,3 +10,7 @@ xgboost
 
 #Deep Learning Libraries
 torch
+
+streamlit
+pytest
+joblib
