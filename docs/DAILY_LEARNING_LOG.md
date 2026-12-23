@@ -156,3 +156,7 @@
 - Day 6: Model cards and responsible model reporting, intended and out-of-scope uses, dataset provenance, model metadata, evaluation metrics, chronological performance analysis, limitations and risk documentation, Markdown and JSON model cards, model artifact verification
 
 - Day 7: Week 11 explainability and reproducibility capstone, multi-model multi-seed experiment tracking, validation-based model selection, test evaluation, individual and grouped permutation importance, expanding-window feature stability, dataset fingerprinting, reproducibility checks, model artifact verification, model cards and responsible reporting
+
+### Week 12 — Deployment and Portfolio Completion
+
+- Day 1: Deployment foundations, saved model loading, inference feature-pipeline recreation, model and feature compatibility checks, Streamlit dashboard development, historical data visualization, prediction probability display, local application testing
