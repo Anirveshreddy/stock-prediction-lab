@@ -164,3 +164,5 @@
 - Day 2: Production-ready inference architecture, reusable feature-engineering module, model artifact validation, input data validation, prediction probability checks, automated unit testing with pytest, integration testing, Streamlit application refactoring and deployment debugging
 
 - Day 3: Production monitoring foundations, raw data quality validation, feature validation, historical versus recent feature distribution analysis, standardized mean-shift monitoring, prediction audit logging, monitoring report generation, Streamlit dashboard monitoring integration
+
+- Day 4: Deployment configuration, deployment-ready data snapshot, model artifact validation, SHA-256 file fingerprinting, deployment manifest, Streamlit configuration, dependency management and deployment preflight checks

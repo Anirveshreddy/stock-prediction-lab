@@ -1,0 +1,24 @@
+{
+    "created_at_utc": "2026-12-29T19:21:52.973281+00:00",
+    "model_file": "models\\week11_day7_best_explainable_model.joblib",
+    "model_sha256": "e794356ed74e064686bf4852bb365451485680f84b674f8993c846a0af8c2b66",
+    "data_file": "data\\deployment\\AAPL_daily_inference.csv",
+    "data_sha256": "7a507d1af00cea28cf5db0c84abf22ac2326b27a40ea22870b9718f7394af09b",
+    "data_rows": 2766,
+    "data_start": "2015-01-02",
+    "data_end": "2025-12-31",
+    "feature_columns": [
+        "return_1d",
+        "return_2d",
+        "return_5d",
+        "volatility_5d",
+        "volatility_20d",
+        "sma_5_ratio",
+        "sma_20_ratio",
+        "intraday_range",
+        "volume_change",
+        "volume_ratio"
+    ],
+    "target_definition": "1 if open[t+2] / open[t+1] - 1 > 0, otherwise 0",
+    "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]"
+}
