@@ -1,6 +1,4 @@
-```text
 yfinance
-
 pandas
 numpy==2.5.3
 matplotlib
@@ -18,4 +16,3 @@ torch
 # Deployment
 streamlit
 joblib==1.6.0
-```
