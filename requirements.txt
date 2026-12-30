@@ -1,18 +1,21 @@
+```text
 yfinance
-pandas==3.1.2
-numpy==2.5.5
+
+pandas
+numpy==2.5.3
 matplotlib
 jupyter
 ipykernel
 
-#Machine Learning Libraries
-scikit-learn==1.10.0
+# Machine Learning Libraries
+scikit-learn==1.9.1
 scipy==1.18.1
 xgboost
 
-#Deep Learning Libraries
+# Deep Learning Libraries
 torch
 
+# Deployment
 streamlit
-pytest
 joblib==1.6.0
+```
