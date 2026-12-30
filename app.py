@@ -11,6 +11,19 @@ st.title("Stock Prediction Lab")
 
 #st.write("Starting application diagnostics...")
 
+import sklearn
+import numpy
+import scipy
+import joblib
+import sys
+
+# st.subheader("Deployment Environment")
+
+# st.write("Python:", sys.version)
+# st.write("Scikit-learn:", sklearn.__version__)
+# st.write("NumPy:", numpy.__version__)
+# st.write("SciPy:", scipy.__version__)
+# st.write("Joblib:", joblib.__version__)
 
 # ==================================================
 # 1. PROJECT CONFIGURATION
@@ -48,6 +61,13 @@ REQUIRED_COLUMNS = [
 # 2. LOAD MODEL
 # ==================================================
 
+st.subheader("Deployment Environment")
+st.write("Python:", sys.version)
+st.write("Scikit-learn:", sklearn.__version__)
+st.write("NumPy:", numpy.__version__)
+st.write("SciPy:", scipy.__version__)
+st.write("Joblib:", joblib.__version__)
+
 @st.cache_resource
 def load_model_package():
 
@@ -55,6 +75,7 @@ def load_model_package():
         raise FileNotFoundError(
             f"Model not found: {MODEL_PATH}"
         )
+
 
     package = joblib.load(MODEL_PATH)
 
