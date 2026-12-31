@@ -1,65 +1,49 @@
 # Stock Prediction Lab
 
-An end-to-end learning project for understanding financial markets and building machine learning models for stock-market prediction.
+A machine-learning project exploring AAPL daily price-direction
+classification through classical ML, boosting, deep learning,
+time-series evaluation, and explainability.
 
-## Project Goal
+## Project highlights
 
-Learn financial markets, Python, statistics, machine learning, and deep learning by progressively building a stock prediction and backtesting system.
+- Historical data preparation and feature engineering.
+- Classical ML, XGBoost, PyTorch, and Transformer experiments.
+- Time-series validation and strategy backtesting.
+- Model explainability and reproducibility.
+- Streamlit application deployed to Streamlit Community Cloud.
 
-## Learning Path
+## Learning roadmap
 
-- Stock-market fundamentals
-- Python and Pandas
-- Financial data analysis
-- Statistics
-- Feature engineering
-- Machine learning
-- Time-series validation
-- Backtesting
-- PyTorch
-- Deep learning
-- LSTM/GRU
-- Model evaluation
-- Deployment
+| Week | Focus |
+|---|---|
+| 1 | Python, data preparation, statistics, and ML foundations |
+| 2 | Model evaluation and classification metrics |
+| 3 | Decision trees and random forests |
+| 4 | Gradient boosting and XGBoost |
+| 5 | Time-series validation and leakage prevention |
+| 6 | Backtesting and strategy evaluation |
+| 7 | PyTorch and neural-network foundations |
+| 8 | Feedforward neural networks |
+| 9 | RNN, LSTM, and GRU sequence models |
+| 10 | Transformer architectures |
+| 11 | Explainability and reproducibility |
+| 12 | Deployment and portfolio readiness |
 
-# Stock Prediction Lab
+## Documentation
 
-A hands-on project to learn financial markets, Python, machine learning, and deep learning by building a stock-direction prediction pipeline.
+- [Project Overview](docs/PROJECT_OVERVIEW.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Setup Guide](docs/SETUP.md)
+- [Model Documentation](docs/MODEL_DOCUMENTATION.md)
+- [Limitations](docs/LIMITATIONS.md)
+- [Daily Learning Log](docs/DAILY_LEARNING_LOG.md)
 
-## Tech Stack
+## Application
 
-Python · Pandas · NumPy · Matplotlib · Scikit-learn · XGBoost · PyTorch · Git/GitHub
-
-## Project Roadmap
-
-| Week    | Focus |
-| Week 1  | Python, stock data, feature engineering, first ML model |
-| Week 2  | Model evaluation and diagnostics |
-| Week 3  | Decision Trees and Random Forest |
-| Week 4  | Gradient Boosting and XGBoost |
-| Week 5  | Time-Series Validation |
-| Week 6  | Backtesting and Trading Strategy Evaluation |
-| Week 7  | PyTorch Fundamentals |
-| Week 8  | Neural Networks |
-| Week 9  | LSTM/GRU Time-Series Models |
-| Week 10 | Multi-Stock Analysis and Model Comparison |
-| Week 11 | Refactoring, Testing, and Application Development |
-| Week 12 | Deployment and Portfolio Documentation |
-
-## Project Structure
-
-- `notebooks/` — Daily exercises and experiments
-- `docs/` — Learning log and project notes
-- `src/` — Reusable Python modules
-- `data/` — Local market data
-
-## Current Progress
-
-**Week 1 completed.** Beginning model evaluation and diagnostics.
+The application is built with Streamlit and deployed through
+Streamlit Community Cloud.
 
 ## Disclaimer
 
-This project is for educational and research purposes Predictions are experimental and are not financial advice or a guarantee of trading profits.
-
-
-
+Educational and research demonstration only. Not investment
+advice or a guarantee of trading performance.

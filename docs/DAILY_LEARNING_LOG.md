@@ -166,3 +166,7 @@
 - Day 3: Production monitoring foundations, raw data quality validation, feature validation, historical versus recent feature distribution analysis, standardized mean-shift monitoring, prediction audit logging, monitoring report generation, Streamlit dashboard monitoring integration
 
 - Day 4: Deployment configuration, deployment-ready data snapshot, model artifact validation, SHA-256 file fingerprinting, deployment manifest, Streamlit configuration, dependency management and deployment preflight checks
+
+- Day 5: Streamlit Community Cloud deployment, GitHub integration, hosted environment configuration, dependency management, Python version compatibility, cloud deployment logs, hosted application validation and deployment troubleshooting
+
+- Day 6: Project documentation, architecture,documentation, model metadata, reproducibility, limitations, setup instructions, README updates, and portfolio readiness.
