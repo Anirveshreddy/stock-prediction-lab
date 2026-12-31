@@ -17,13 +17,6 @@ import scipy
 import joblib
 import sys
 
-# st.subheader("Deployment Environment")
-
-# st.write("Python:", sys.version)
-# st.write("Scikit-learn:", sklearn.__version__)
-# st.write("NumPy:", numpy.__version__)
-# st.write("SciPy:", scipy.__version__)
-# st.write("Joblib:", joblib.__version__)
 
 # ==================================================
 # 1. PROJECT CONFIGURATION
