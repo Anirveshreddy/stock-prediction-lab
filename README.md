@@ -38,10 +38,6 @@ time-series evaluation, and explainability.
 - [Limitations](docs/LIMITATIONS.md)
 - [Daily Learning Log](docs/DAILY_LEARNING_LOG.md)
 
-## Application
-
-The application is built with Streamlit and deployed through
-Streamlit Community Cloud.
 
 ## Live Application
 
