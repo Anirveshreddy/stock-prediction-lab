@@ -43,6 +43,16 @@ time-series evaluation, and explainability.
 The application is built with Streamlit and deployed through
 Streamlit Community Cloud.
 
+## Live Application
+
+The Stock Prediction Lab is deployed and publicly accessible through **Streamlit Community Cloud**. The interactive application provides a web-based interface to explore AAPL stock data, view machine-learning prediction results, and examine model information.
+
+**Explore the live application:**
+
+[Launch Stock Prediction Lab](https://stock-prediction-lab-94znz2jcclcfymx2b5eygy.streamlit.app/)
+
+*Deployed using Streamlit Community Cloud with GitHub integration.*
+
 ## Disclaimer
 
 Educational and research demonstration only. Not investment
