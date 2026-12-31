@@ -170,3 +170,5 @@
 - Day 5: Streamlit Community Cloud deployment, GitHub integration, hosted environment configuration, dependency management, Python version compatibility, cloud deployment logs, hosted application validation and deployment troubleshooting
 
 - Day 6: Project documentation, architecture,documentation, model metadata, reproducibility, limitations, setup instructions, README updates, and portfolio readiness.
+
+- Day 7: Final capstone audit, repository integrity, model artifact verification, dependency audit, local and cloud,application validation, project summary, and portfolio preparation.
