@@ -70,43 +70,52 @@
 - **Day 6:** Overfitting, Underfitting, Learning Curves, Dropout, Weight Decay, Early Stopping, Regularization, Model Comparison, Classification Metrics
 - **Day 7:** PyTorch Neural Network Capstone, Feature Engineering, Multi-Session Prediction Targets, Chronological Data Splitting, Feature Scaling, Mini-Batch Training, Regularization, Checkpointing, Final Test Evaluation
 
-Week 8 — Neural Network Architecture and Experiments
+## Week 8 — Neural Network Architecture and Experiments
+
 - Day 1: Feedforward Neural Network Architecture, Input/Hidden/Output Layers, Neurons, Weights, Biases, ReLU, Feature Engineering, Chronological Data Splitting, Feature Standardization, DataLoaders, BCEWithLogitsLoss, Adam, Early Stopping
 - Day 2: Neural Network Architecture Comparison, Network Width and Depth, Small/Medium/Large Architectures, Configurable PyTorch Models, Trainable Parameters, Reusable Training Functions, Early Stopping, Validation Metrics, Baseline Comparison
 - Day 3: Neural Network Hyperparameter Tuning, Model Parameters vs Hyperparameters, Learning Rates, Optimizer Behavior, Batch Sizes, Mini-Batch Gradient Updates, Dropout, Regularization, Controlled Experiments, Validation Loss Comparison, Hyperparameter Selection, Experiment Tracking
 - Day 4: Neural Network Feature Selection and Importance, Feature Selection, Dimensionality Reduction, Correlation Analysis, Redundant Features, Permutation Feature Importance, Validation Log-Loss Impact, Repeated Permutations, Full vs Reduced-Feature Models, Feature-Selection Bias, Generalization Limitations
 - Day 5: Neural Network Regularization, Dropout, Weight Decay, Early Stopping, Training vs Validation Loss, Overfitting, Underfitting, Generalization, Validation-Period Stability, Final Test Evaluation
 - Day 6: Neural Network Evaluation, Log Loss, Brier Score, Balanced Accuracy, Precision, Recall, ROC-AUC, Threshold Sensitivity, Probability Calibration, Chronological Robustness Analysis, Baseline Comparison
-- Day 7: Neural Network Capstone, End-to-End AAPL Prediction Pipeline, Architecture Comparison, Regularization, Early Stopping, Validation-Based Model Selection, Test Evaluation, Permutation Feature Importance, Model Serialization, Checkpoint Reload Verification
-Week 9 — Sequence Modeling with RNN, LSTM and GRU
+- Day 7: Neural Network Capstone, End-to-End AAPL Prediction Pipeline, Architecture Comparison, Regularization, Early Stopping, Validation-Based Model Selection, Test Evaluation, Permutation Feature Importance, Model Serialization, Checkpoint Reload Verification.
+
+## Week 9 — Sequence Modeling with RNN, LSTM and GRU
+
 - Day 1: Sequence Modeling Fundamentals, Sliding Windows, Lookback Periods, LSTM Input Shapes, Chronological Sequence Preparation, Leakage-Safe Feature Scaling
 - Day 2: Vanilla RNN Architecture, Hidden States, Recurrent Sequence Processing, PyTorch nn.RNN, BCEWithLogitsLoss, Early Stopping, Validation-Based Checkpoint Selection
 - Day 3: LSTM Architecture, Vanishing Gradients, Forget/Input/Output Gates, Cell States vs Hidden States, PyTorch nn.LSTM, Recurrent Model Training, Evaluation
 - Day 4: GRU Architecture, Reset and Update Gates, Hidden-State Updates, PyTorch nn.GRU, Recurrent Model Training, Early Stopping, Baseline Comparison
 - Day 5: RNN vs LSTM vs GRU Comparison, Controlled Experiments, Recurrent Architecture Complexity, Validation-Based Checkpoint Selection, Test Evaluation, Baseline Comparison
 - Day 6: GRU Sequence-Length Experiments, Hidden-Size Tuning, Controlled Model Comparisons, Validation-Based Configuration Selection, Test-Set Evaluation, Model Complexity, Overfitting
-- Day 7: Sequence Modeling Capstone, RNN/LSTM/GRU Comparison, GRU Sequence-Length and Hidden-Size Experiments, Validation-Based Model Selection, Test Evaluation, Baseline Comparison, Checkpoint Saving, Reload Verification
-Week 10 — Transformer Models for Stock Prediction
+- Day 7: Sequence Modeling Capstone, RNN/LSTM/GRU Comparison, GRU Sequence-Length and Hidden-Size Experiments, Validation-Based Model Selection, Test Evaluation, Baseline Comparison, Checkpoint Saving, Reload Verification.
+
+## Week 10 — Transformer Models for Stock Prediction
+
 - Day 1: Transformer Foundations, Attention Mechanisms, Query/Key/Value Projections, Scaled Dot-Product Self-Attention, Softmax Attention Weights, Causal Masking, PyTorch Implementation
 - Day 2: Sinusoidal Positional Encoding, Sequence-Order Representation, Embedding Projections, Multi-Head Self-Attention, Q/K/V Head Splitting, Attention Visualization, PyTorch MultiheadAttention
 - Day 3: Transformer Encoder Architecture, Residual Connections, Layer Normalization, Position-Wise Feedforward Networks, Encoder Stacking, PyTorch Transformer Implementation, Sequence-to-One Classification Head
 - Day 4: Transformer Stock Prediction Pipeline, Chronological Data Splitting, Training-Only Feature Scaling, Sliding-Window Sequences, PyTorch Transformer Training, AdamW Optimization, Validation-Based Early Stopping, Test Evaluation, Baseline Comparison, Checkpoint Saving and Reloading
 - Day 5: Transformer Hyperparameter Tuning, Model Dimension and Attention Head Experiments, Encoder Depth Comparison, Dropout Regularization, Learning-Rate Optimization, Validation-Based Model Selection, Experiment Tracking, Checkpoint Management
 - Day 6: Transformer Evaluation, Baseline Comparison, Probability Calibration, Chronological Performance Diagnostics, Confidence and Error Analysis, Random-Seed Robustness, Attention Interpretation Limitations, Evaluation Reporting
-- Day 7: Standalone Transformer Capstone, Adjusted Open-to-Open Target Engineering, Chronological Data Splitting, Training-Only Standardization, Multi-Seed Transformer Training, Validation-Based Model Selection, Baseline Comparison, Calibration, Chronological Error Analysis, Checkpoint Verification, Research-Readiness Reporting
-Week 11 — Model Explainability and Reproducibility
+- Day 7: Standalone Transformer Capstone, Adjusted Open-to-Open Target Engineering, Chronological Data Splitting, Training-Only Standardization, Multi-Seed Transformer Training, Validation-Based Model Selection, Baseline Comparison, Calibration, Chronological Error Analysis, Checkpoint Verification, Research-Readiness Reporting.
+
+## Week 11 — Model Explainability and Reproducibility
+
 - Day 1: Model Explainability Foundations, Global and Local Explanations, Random Forest Baseline, Validation-Based Permutation Importance, Correlated Feature Analysis, Grouped Permutation Importance, Local Prediction Diagnostics
 - Day 2: SHAP Explainability, TreeExplainer, Baseline Predictions, SHAP Values, Global and Local Explanations, Waterfall Plots, SHAP Feature Importance, Permutation Importance Comparison, Explainability Limitations
 - Day 3: Cross-Model Explainability, Logistic Regression, Random Forest, Gradient Boosting, Common Probability-Scale SHAP Explanations, Global and Local Feature Contributions, Feature-Ranking Comparison, Spearman Rank Agreement
 - Day 4: Temporal Feature Importance Stability, Expanding-Window Retraining, Chronological Evaluation Windows, Permutation Importance Across Periods, Feature-Ranking Stability, Spearman Correlation, Permutation Variability, Robustness Analysis
 - Day 5: Experiment Tracking and Reproducibility, Unique Experiment Run IDs, Model Configuration Tracking, Multi-Seed Experiments, Validation-Based Model Selection, Environment and Dataset Fingerprinting, Experiment CSV/JSON Logging, Model Artifact Saving, Reload Verification
 - Day 6: Model Cards and Responsible Model Reporting, Intended and Out-of-Scope Uses, Dataset Provenance, Model Metadata, Evaluation Metrics, Chronological Performance Analysis, Limitations and Risk Documentation, Markdown and JSON Model Cards, Model Artifact Verification
-- Day 7: Explainability and Reproducibility Capstone, Multi-Model Multi-Seed Experiment Tracking, Validation-Based Model Selection, Test Evaluation, Individual and Grouped Permutation Importance, Expanding-Window Feature Stability, Dataset Fingerprinting, Reproducibility Checks, Model Artifact Verification, Model Cards, Responsible Reporting
-Week 12 — Deployment and Portfolio Completion
+- Day 7: Explainability and Reproducibility Capstone, Multi-Model Multi-Seed Experiment Tracking, Validation-Based Model Selection, Test Evaluation, Individual and Grouped Permutation Importance, Expanding-Window Feature Stability, Dataset Fingerprinting, Reproducibility Checks, Model Artifact Verification, Model Cards, Responsible Reporting.
+
+## Week 12 — Deployment and Portfolio Completion
+
 - Day 1: Deployment Foundations, Saved Model Loading, Inference Feature-Pipeline Recreation, Model and Feature Compatibility Checks, Streamlit Dashboard Development, Historical Data Visualization, Prediction Probability Display, Local Application Testing
 - Day 2: Production-Ready Inference Architecture, Reusable Feature-Engineering Module, Model Artifact Validation, Input Data Validation, Prediction Probability Checks, Automated Unit Testing with Pytest, Integration Testing, Streamlit Application Refactoring, Deployment Debugging
 - Day 3: Production Monitoring Foundations, Raw Data Quality Validation, Feature Validation, Historical vs Recent Feature Distribution Analysis, Standardized Mean-Shift Monitoring, Prediction Audit Logging, Monitoring Report Generation, Streamlit Dashboard Monitoring Integration
 - Day 4: Deployment Configuration, Deployment-Ready Data Snapshot, Model Artifact Validation, SHA-256 File Fingerprinting, Deployment Manifest, Streamlit Configuration, Dependency Management, Deployment Preflight Checks
 - Day 5: Streamlit Community Cloud Deployment, GitHub Integration, Hosted Environment Configuration, Dependency Management, Python Version Compatibility, Cloud Deployment Logs, Hosted Application Validation, Deployment Troubleshooting
 - Day 6: Project Documentation, Architecture Documentation, Model Metadata, Reproducibility, Dataset Fingerprinting, Project Limitations, Setup Instructions, README Development, Portfolio Readiness
-- Day 7: Final Capstone Audit, Repository Integrity, Model Artifact Verification, Dependency Audit, Local and Cloud Application Validation, End-to-End Testing, Project Summary, Portfolio Preparation, Resume Documentation, Interview Readiness
+- Day 7: Final Capstone Audit, Repository Integrity, Model Artifact Verification, Dependency Audit, Local and Cloud Application Validation, End-to-End Testing, Project Summary, Portfolio Preparation, Resume Documentation, Interview Readiness.
